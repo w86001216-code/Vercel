@@ -1,12 +1,4 @@
-	
-version	2
-builds	
-0	
-src	"package.json"
-use	"@vercel/next"
-routes	
-0	
-src	"/api/(.*)"
-dest	"/api/index.js"
-env	
-STRIPE_PUBLIC_KEY	"@stripe_public_key"
+cd C:\Users\Administrator\.openclaw\workspace\serbia-fashion-store
+git add .
+git commit -m "Ready for Vercel deployment"
+git push origin main
